@@ -1,3 +1,5 @@
+# 「らじすな」API
+
 iOS/Androidアプリ「らじすな」で利用しているRadiko関連の各種APIとなります。  
 「らじすな」で使う場合は、以下APIをサーバにアップロードし、アプリ側ソースを修正し、正しくURLを設定（API_PATHに）する必要があります。
 
@@ -16,6 +18,12 @@ iOS/Androidアプリ「らじすな」で利用しているRadiko関連の各種
 | --- | --- |
 | checkLastUpdateNews.py | 自前のBLOG等の更新をチェックし、アプリの最新情報があるかどうか取得 |
 | checkLicenseKey.py | アプリのライセンス登録を確認し、クーポン付与する情報を取得 |
+
+　  
+■ 「らじすな」ソースコード
+
+[らじすな for iOS with Watch](https://github.com/jjworkshop/Radisna-iOS)  
+[らじすな for Android](https://github.com/jjworkshop/Radisna-Android)
 
 
 
